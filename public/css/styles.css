@@ -1,0 +1,391 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e8f0f7, #f4f9fd);
+  color: #243447;
+}
+
+
+.navbar {
+  background: linear-gradient(90deg, #0b3c5d, #145374);
+  padding: 16px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.navbar h1 {
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.navbar button {
+  background: #ef5350;
+  border: none;
+  padding: 8px 18px;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.navbar button:hover {
+  background: #d8433e;
+}
+
+
+.page {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+
+.card {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+  margin-bottom: 30px;
+}
+
+
+h2 {
+  margin-bottom: 20px;
+  color: #0b3c5d;
+  font-weight: 600;
+}
+
+
+label {
+  font-weight: 600;
+  display: block;
+  margin-top: 16px;
+  margin-bottom: 6px;
+  color: #34495e;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #cfd9e2;
+  font-size: 14px;
+  background: rgba(255,255,255,0.85);
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #0b3c5d;
+  box-shadow: 0 0 0 2px rgba(11,60,93,0.15);
+}
+
+
+.primary-btn {
+  margin-top: 22px;
+  width: 100%;
+  padding: 13px;
+  background: linear-gradient(135deg, #0b3c5d, #145374);
+  color: white;
+  border: none;
+  border-radius: 24px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.primary-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(11,60,93,0.3);
+}
+
+
+.danger-btn {
+  margin-top: 10px;
+  background: linear-gradient(135deg, #ef5350, #e53935);
+  color: white;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 18px;
+  cursor: pointer;
+}
+
+
+.link {
+  color: #0b3c5d;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+
+.appointment-card {
+  background: rgba(255,255,255,0.85);
+  border-left: 6px solid #0b3c5d;
+  padding: 16px;
+  border-radius: 12px;
+  margin-bottom: 14px;
+}
+
+.appointment-card p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+
+.status {
+  padding: 5px 12px;
+  border-radius: 14px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status.pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.status.approved {
+  background: #d4edda;
+  color: #155724;
+}
+
+.status.rejected {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+
+
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e8f0f7, #f4f9fd);
+  color: #243447;
+}
+
+
+.navbar {
+  background: linear-gradient(90deg, #0b3c5d, #145374);
+  padding: 16px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.navbar h1 {
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.navbar button {
+  background: #ef5350;
+  border: none;
+  padding: 8px 18px;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.navbar button:hover {
+  background: #d8433e;
+}
+
+
+.page {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+
+.card {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+  margin-bottom: 30px;
+}
+
+
+h2 {
+  margin-bottom: 20px;
+  color: #0b3c5d;
+  font-weight: 600;
+}
+
+
+label {
+  font-weight: 600;
+  display: block;
+  margin-top: 16px;
+  margin-bottom: 6px;
+  color: #34495e;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #cfd9e2;
+  font-size: 14px;
+  background: rgba(255,255,255,0.85);
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #0b3c5d;
+  box-shadow: 0 0 0 2px rgba(11,60,93,0.15);
+}
+
+
+.primary-btn {
+  margin-top: 22px;
+  width: 100%;
+  padding: 13px;
+  background: linear-gradient(135deg, #0b3c5d, #145374);
+  color: white;
+  border: none;
+  border-radius: 24px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.primary-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(11,60,93,0.3);
+}
+
+
+.danger-btn {
+  margin-top: 10px;
+  background: linear-gradient(135deg, #ef5350, #e53935);
+  color: white;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 18px;
+  cursor: pointer;
+}
+
+
+.link {
+  color: #0b3c5d;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+
+.appointment-card {
+  background: rgba(255,255,255,0.85);
+  border-left: 6px solid #0b3c5d;
+  padding: 16px;
+  border-radius: 12px;
+  margin-bottom: 14px;
+}
+
+.appointment-card p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+
+.status {
+  padding: 5px 12px;
+  border-radius: 14px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status.pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.status.approved {
+  background: #d4edda;
+  color: #155724;
+}
+
+.status.rejected {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+
+
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+
+.home-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255,255,255,0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.home-icon:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-1px);
+}
+
+.home-icon span {
+  color: white;
+  font-size: 16px;
+  line-height: 1;
+}
+
+
+.navbar button {
+  border-radius: 20px;
+  padding: 7px 16px;
+}

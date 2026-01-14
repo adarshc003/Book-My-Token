@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Appointment | Book My Token</title>
+
+  <link rel="stylesheet" href="/css/styles.css">
+
+  <!-- JS -->
+  <script src="/js/auth.js" defer></script>
+  <script src="/js/patient.js" defer></script>
+</head>
+
+<body onload="loadDoctors()">
+
+  <!-- NAVBAR -->
+  <div class="navbar">
+    <h1>Book My Token</h1>
+
+    <div class="nav-right">
+      <div class="home-icon" onclick="location.href='/'" title="Home">
+        <span>🏠</span>
+      </div>
+      <button onclick="logout()">Logout</button>
+    </div>
+  </div>
+
+  <!-- PAGE -->
+  <div class="page">
+    <div class="card">
+
+      <h2>Book Appointment</h2>
+
+      <form onsubmit="bookAppointment(event)">
+
+        <!-- DOCTOR DROPDOWN -->
+        <label>Doctor</label>
+        <select id="doctor" required>
+          <option value="">Loading doctors...</option>
+        </select>
+
+        <!-- DATE -->
+        <label>Date</label>
+        <input type="date" id="date" required>
+
+        <!-- TIME -->
+        <label>Time</label>
+        <input type="time" id="time" required>
+
+        <!-- REASON -->
+        <label>Reason</label>
+        <input type="text" id="reason" placeholder="Reason for visit">
+
+        <button class="primary-btn">
+          Book Appointment
+        </button>
+
+      </form>
+
+    </div>
+  </div>
+
+</body>
+</html>

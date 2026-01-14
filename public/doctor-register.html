@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Doctor Registration | Book My Token</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="/js/auth.js" defer></script>
+</head>
+
+<body>
+
+  <div class="navbar">
+    <h1>Book My Token</h1>
+  </div>
+
+  <div class="page">
+    <div class="card">
+
+      <h2>Doctor Registration</h2>
+
+      <form onsubmit="handleDoctorRegister(event)">
+
+        <label>Doctor Name</label>
+        <input type="text" id="name" required>
+
+        <label>Email</label>
+        <input type="email" id="email" required>
+
+        <label>Password</label>
+        <input type="password" id="password" required>
+
+        <label>Doctor Access Code</label>
+        <input type="password" id="secret" required
+               placeholder="Provided by clinic">
+
+        <button class="primary-btn">Register</button>
+      </form>
+
+      <p style="margin-top:15px">
+        Already registered?
+        <a class="link" href="/doctor-login.html">Login</a>
+      </p>
+
+    </div>
+  </div>
+
+</body>
+</html>

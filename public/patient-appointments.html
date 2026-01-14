@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Appointments</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="/js/patient.js" defer></script>
+  <script src="/js/auth.js" defer></script>
+</head>
+
+<body onload="loadMyAppointments()">
+
+  <div class="navbar">
+  <h1>CityCare Clinic</h1>
+
+  <div class="nav-right">
+    <!-- Home icon -->
+    <div class="home-icon" onclick="location.href='/'" title="Home">
+      <span>🏠</span>
+    </div>
+
+    <!-- Logout -->
+    <button type="button" onclick="logout()">Logout</button>
+  </div>
+</div>
+
+
+
+
+
+  <div class="page">
+    <div class="card">
+      <h2>My Appointments</h2>
+      <div id="appointmentsList"></div>
+    </div>
+  </div>
+
+</body>
+</html>

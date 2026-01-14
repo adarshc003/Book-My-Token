@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Patient Dashboard | Book My Token</title>
+
+  <link rel="stylesheet" href="/css/styles.css">
+
+  <script src="/js/auth.js" defer></script>
+  <script src="/js/patient-dashboard.js" defer></script>
+</head>
+
+<body onload="loadMyAppointments()">
+
+  <!-- NAVBAR -->
+  <div class="navbar">
+    <h1>Book My Token</h1>
+
+    <div class="nav-right">
+      <div class="home-icon" onclick="location.href='/'" title="Home">🏠</div>
+      <button onclick="logout()">Logout</button>
+    </div>
+  </div>
+
+  <!-- PAGE -->
+  <div class="page">
+    <div class="card">
+
+      <h2>My Appointments</h2>
+
+      <div id="appointments">
+        Loading appointments...
+      </div>
+
+      <div style="margin-top:20px">
+        <button class="primary-btn"
+          onclick="location.href='/book-appointment.html'">
+          Book New Appointment
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>

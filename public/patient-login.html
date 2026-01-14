@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login | CityCare Clinic</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="/css/styles.css">
+
+  <!-- JS -->
+  <script src="/js/auth.js" defer></script>
+</head>
+
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+ <div class="navbar">
+  <h1>CityCare Clinic</h1>
+
+  <div class="nav-right">
+    <!-- Home icon -->
+    <div class="home-icon" onclick="location.href='/'" title="Home">
+      <span>🏠</span>
+    </div>
+
+    <!-- Logout -->
+    <button type="button" onclick="logout()">Logout</button>
+  </div>
+</div>
+
+
+
+  <!-- ===== PAGE ===== -->
+  <div class="page">
+    <div class="card">
+
+      <h2>Patient Login</h2>
+
+      <!-- Patient Login -->
+      <form onsubmit="handleLogin(event, 'patient')">
+
+        <label>Email</label>
+        <input
+          type="email"
+          id="email"
+          placeholder="Enter your email"
+          required
+          autocomplete="username"
+        >
+
+        <label>Password</label>
+        <input
+          type="password"
+          id="password"
+          placeholder="Enter your password"
+          required
+          autocomplete="current-password"
+        >
+
+        <button class="primary-btn" type="submit">
+          Login
+        </button>
+      </form>
+
+      <!-- Links Section -->
+      <div style="margin-top: 18px; text-align: center;">
+
+        <a class="link" href="/patient-register.html">
+          New patient? Register here
+        </a>
+
+        <br><br>
+
+        <span style="color:#666; font-size:14px;">
+          Are you a doctor?
+        </span>
+
+        <a class="link" href="/doctor-login.html">
+          Login here
+        </a>
+
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>

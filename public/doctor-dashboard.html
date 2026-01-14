@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Doctor Dashboard</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="/js/doctor.js" defer></script>
+  <script src="/js/auth.js" defer></script>
+</head>
+
+<body onload="loadDoctorDashboard()">
+
+ <div class="navbar">
+  <h1>CityCare Clinic</h1>
+
+  <div class="nav-right">
+    <!-- Home icon -->
+    <div class="home-icon" onclick="location.href='/'" title="Home">
+      <span>🏠</span>
+    </div>
+
+    <!-- Logout -->
+    <button type="button" onclick="logout()">Logout</button>
+  </div>
+</div>
+
+
+
+
+
+  <div class="page">
+    <div class="card">
+      <h2>Doctor Dashboard</h2>
+      <p id="welcome"></p>
+    </div>
+
+    <div class="card">
+      <h2>Appointments</h2>
+      <div id="appointmentsList"></div>
+    </div>
+  </div>
+
+</body>
+</html>
